@@ -1,0 +1,91 @@
+46:57:36 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+46:57:36 Tab67 RenderProcessGone
+46:57:36 Microsoft.UnloadController.ClearUnloadState
+46:57:36 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+46:57:36 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+46:57:36 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+46:57:36 Microsoft.UnloadController.ClearUnloadState
+46:57:36 Browser67 Close Tab67 at 0
+46:57:36 Microsoft.Shutdown.OnWindowClosing
+46:57:36 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+46:57:36 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+46:57:36 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+46:57:36 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+46:57:36 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+46:57:36 Widget Closed: WebView2MinimalFrame
+46:57:36 Microsoft.UnloadController.TabStripEmpty
+46:57:36 Widget Closed: WebView2MinimalFrame
+46:57:36 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+46:57:36 Microsoft.Shutdown.OnWindowClosing
+46:57:36 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+46:57:36 Microsoft.Browser_Removed
+46:57:36 Widget Closed: WebView2MinimalFrame
+46:57:36 Microsoft.BrowserList.AddBrowser
+46:57:36 Browser77 Insert active Tab77 at 0
+46:57:36 Tab77 StartNav395 #auto_toplevel
+46:57:36 Tab77 StartNav396 #typed
+46:57:36 Tab77 FinishNav395
+46:57:36 Tab77 PageLoad
+46:57:36 Tab77 FinishNav396
+46:57:36 Tab77 PageLoad
+46:57:36 Tab77 StartNav397 #typed
+46:57:36 Tab77 FinishNav397
+46:57:36 Tab77 PageLoad
+46:57:38 Tab77 StartNav398 #typed
+46:57:38 Tab77 FinishNav398
+46:57:38 Tab77 PageLoad
+46:57:40 Tab77 StartNav399 #typed
+46:57:40 Tab77 FinishNav399
+46:57:40 Tab77 PageLoad
+46:57:45 Tab68 StartNav400 #typed
+46:57:45 Tab68 FinishNav400
+46:57:45 Tab68 PageLoad
+46:57:48 Tab68 StartNav401 #typed
+46:57:49 Tab68 FinishNav401
+46:57:49 Tab68 PageLoad
+46:57:52 Tab68 StartNav402 #typed
+46:57:52 Tab68 FinishNav402
+46:57:52 Tab68 PageLoad
+46:57:59 Tab68 StartNav403 #typed
+46:57:59 Tab68 FinishNav403
+46:57:59 Tab68 PageLoad
+46:58:04 Tab68 StartNav404 #typed
+46:58:04 Tab68 FinishNav404
+46:58:04 Tab68 PageLoad
+46:58:17 Tab68 StartNav405 #typed
+46:58:18 Tab68 FinishNav405
+46:58:18 Tab68 PageLoad
+46:58:22 Tab68 StartNav406 #typed
+46:58:22 Tab68 FinishNav406
+46:58:22 Tab68 PageLoad
+46:58:23 Tab68 StartNav407 #typed
+46:58:23 Tab68 FinishNav407
+46:58:23 Tab68 PageLoad
+46:58:57 Tab76 StartNav408 #typed
+46:58:57 Tab76 FinishNav408
+46:58:57 Tab76 PageLoad
+46:58:59 Tab76 StartNav409 #typed
+46:58:59 Tab76 FinishNav409
+46:58:59 Tab76 PageLoad
+123:19:58 Tab68 StartNav410 #typed
+123:19:58 Tab68 FinishNav410 ERR_FILE_NOT_FOUND
+123:19:58 Tab68 PageLoad
+123:20:09 Tab68 StartNav411 #typed
+123:20:09 Tab68 FinishNav411 ERR_FILE_NOT_FOUND
+123:20:09 Tab68 PageLoad
+123:20:10 Tab68 StartNav412 #typed
+123:20:10 Tab68 FinishNav412 ERR_FILE_NOT_FOUND
+123:20:10 Tab68 PageLoad
+123:20:10 Tab68 StartNav413 #typed
+123:20:10 Tab68 FinishNav413 ERR_FILE_NOT_FOUND
+123:20:10 Tab68 PageLoad
+126:03:25 Tab68 StartNav414 #typed
+126:03:25 Tab68 FinishNav414 ERR_FILE_NOT_FOUND
+126:03:25 Tab68 PageLoad
+126:03:36 Tab77 StartNav415 #typed
+126:03:36 Tab77 FinishNav415 ERR_FILE_NOT_FOUND
+126:03:36 Tab77 PageLoad
+126:03:50 Tab1 StartNav416 #typed
+126:03:50 Tab1 FinishNav416 ERR_FILE_NOT_FOUND
+126:03:50 Tab1 PageLoad
+246:44:19 Microsoft.Shutdown.OnWindowClosing
